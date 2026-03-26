@@ -84,3 +84,7 @@ The Search Head is the component responsible for searching, analyzing, and visua
 
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/6035094e-4687-4e65-ae2e-6b9aaaf2d4e0" />
 
+## Conclusions
+
+In this project, we were able to understand some of the core features of Splunk and use the search bar to query and filter logs, providing clear visibility into the desired data.
+The search language is concise and accessible, even for those with a basic level of knowledge, which makes Splunk a powerful tool.
